@@ -1,3 +1,7 @@
 *.docx
 ~$*.docx
-Prac9/C2_B1_08_Soham_Admane_ML_Lab_09.ipynb
+# Other students' notebooks
+C2_B1_*_ML_Lab_*.ipynb
+Prac*/C2_B1_*_ML_Lab_*.ipynb
+.ipynb_checkpoints/
+__pycache__/
