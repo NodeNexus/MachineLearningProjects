@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Machine learning practicals by Vaishnav Balpande</title>
+<meta name="description" content="Nine practicals and one capstone project, from the first look at a dataset to a tuned model. All of them run.">
+<link rel="canonical" href="https://nodenexus.github.io/MachineLearningProjects/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Machine learning practicals by Vaishnav Balpande">
+<meta property="og:description" content="Nine practicals and one capstone project, from the first look at a dataset to a tuned model. All of them run.">
+<meta property="og:url" content="https://nodenexus.github.io/MachineLearningProjects/">
+<meta property="og:image" content="https://nodenexus.github.io/MachineLearningProjects/preview.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Google+Sans+Flex:wght@400..600&amp;family=Google+Sans+Code:wght@400&amp;display=swap">
+<link rel="stylesheet" href="site.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to the content</a>
+<header class="top wrap">
+<a class="me" href="https://projectsbyvaish.onrender.com"><img src="favicon.svg" alt="" width="34" height="34"><span>Vaishnav Balpande</span></a>
+<nav aria-label="Main"><a class="pill" href="../NodeNexus/">All projects</a><a class="pill dark" href="https://github.com/NodeNexus/MachineLearningProjects">GitHub</a></nav>
+</header>
+<main id="main">
+<div class="hero wrap"><h1>Machine learning practicals</h1><p class="lead">Nine practicals and one capstone project, from the first look at a dataset to a tuned model. All of them run.</p><div class="actions"><a class="pill dark" href="https://github.com/NodeNexus/MachineLearningProjects">See the code</a><a class="pill" href="#build">Run it yourself</a></div></div>
+<section class="wrap gallery" aria-label="Pictures"><div class="shots first"><figure><img src="shots/colours.png" alt="Scatter plot of thousands of sensor readings, each dot in its measured colour" width="1200" height="962"><figcaption>ColorVision: 11,092 readings of a colour sensor, drawn by their share of red and green.</figcaption></figure><figure><img src="shots/knn.png" alt="Line chart: accuracy rises from 62% with one neighbour to 74.5% with nineteen" width="857" height="474"><figcaption>Practical 5: how many neighbours should have a vote?</figcaption></figure><figure><img src="shots/clusters.png" alt="Scatter plot of customers in three groups, two of them far away from the rest" width="984" height="484"><figcaption>Practical 9: three groups of customers. Two customers are a group of their own.</figcaption></figure><figure><img src="shots/tree.png" alt="The first levels of a decision tree for red wine" width="1200" height="616"><figcaption>Practical 4: the first question the tree asks about a wine is how strong it is.</figcaption></figure></div></section>
+<section class="part wrap">
+<div class="side"><h2>What it does</h2></div>
+<div><ul class="lines"><li>One notebook per topic, each with its dataset beside it.</li><li>Shows every step: looking at the data, preparing it, training, and measuring on data the model has not seen.</li><li>Says when a good number is misleading, for example 96.6% accuracy that finds no failures at all.</li></ul></div>
+</section>
+<section class="part wrap" id="build">
+<div class="side"><h2>Run it</h2></div>
+<div><ol class="steps"><li><div><p>Get the code:</p>
+<pre tabindex="0"><code>git clone https://github.com/NodeNexus/MachineLearningProjects.git
+cd MachineLearningProjects
+pip install -r requirements.txt
+jupyter lab</code></pre>
+</div></li><li><div>Open a notebook and run it from top to bottom. Practical 6 also needs <code>pip install tensorflow</code>.</div></li></ol></div>
+</section>
+<section class="part wrap">
+<div class="side"><h2>The notebooks</h2></div>
+<div><div class="panel"><table class="data" role="table"><thead><tr role="row"><th scope="col" role="columnheader">Notebook</th><th scope="col" role="columnheader">Topic</th><th scope="col" role="columnheader">Result</th></tr></thead><tbody><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/MachineLearningProjects/blob/main/Prac1/PRAC1.ipynb">Practical 1</a></td><td role="cell">First look at the Titanic passengers</td><td role="cell">charts of age, class and fare</td></tr><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/MachineLearningProjects/blob/main/Prac2/PRAC2.ipynb">Practical 2</a></td><td role="cell">Linear regression on US house prices</td><td role="cell">one input against five</td></tr><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/MachineLearningProjects/blob/main/Prac3/PRAC3.ipynb">Practical 3</a></td><td role="cell">Find-S and Candidate Elimination</td><td role="cell">both written by hand</td></tr><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/MachineLearningProjects/blob/main/Prac4/prac4.ipynb">Practical 4</a></td><td role="cell">Decision tree on the quality of red wine</td><td role="cell">tree, ROC and learning curves</td></tr><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/MachineLearningProjects/blob/main/Prac5/Prac5.ipynb">Practical 5</a></td><td role="cell">KNN on diabetes data</td><td role="cell">74.5% with K = 19; predicting the BMI reaches R² 0.26</td></tr><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/MachineLearningProjects/blob/main/Prac6/PRAC6.ipynb">Practical 6</a></td><td role="cell">Neural network on wheat seeds</td><td role="cell">92.9% on 42 test seeds</td></tr><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/MachineLearningProjects/blob/main/Prac7/PRAC7.ipynb">Practical 7</a></td><td role="cell">Naive Bayes on raisins</td><td role="cell">82.8%</td></tr><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/MachineLearningProjects/blob/main/Prac8/PRAC8.ipynb">Practical 8</a></td><td role="cell">Support vector machines on machine failures</td><td role="cell">linear: 96.6% accuracy but no failure found; RBF finds 20.6% of them</td></tr><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/MachineLearningProjects/blob/main/Prac9/prac9.ipynb">Practical 9</a></td><td role="cell">K-Means and hierarchical clustering of wholesale customers</td><td role="cell">3 groups, silhouette 0.548</td></tr><tr role="row"><td role="cell"><a href="https://github.com/NodeNexus/MachineLearningProjects/blob/main/ColorVision/ColorVision_ML_Presentation.ipynb">ColorVision</a></td><td role="cell">Capstone: 32 colours from a TCS34725 sensor</td><td role="cell">decision tree about 98% on 11,092 readings</td></tr></tbody></table></div></div>
+</section>
+<section class="part wrap">
+<div class="side"><h2>Good to know</h2></div>
+<div><ul class="lines"><li>ColorVision: brightness alone already gives 90.1%, and the colour channels without it only 17.1%. Each colour was recorded in its own light, so the model mostly learned the light. New recordings under equal light would be the next step.</li><li>The datasets come from public sources and keep their own licences.</li></ul></div>
+</section>
+<section class="part wrap">
+<div class="side"><h2>Tested</h2></div>
+<div><div class="text"><p>All notebooks except Practical 6 were run from top to bottom in December 2026 with Python 3.12. Practical 6 needs TensorFlow and shows its saved results.</p></div></div>
+</section>
+</main>
+<footer class="end wrap">
+<a class="next" href="../Data-Analysis-And-Visualization/"><span>Next project</span><b>Data analysis practicals</b></a>
+<p class="base"><a href="https://projectsbyvaish.onrender.com">Portfolio</a><a href="../NodeNexus/">All projects</a><a href="https://github.com/NodeNexus">GitHub</a></p>
+</footer>
+<script>if (new URLSearchParams(location.search).has('shot')) document.documentElement.classList.add('shot');</script>
+
+</body>
+</html>
